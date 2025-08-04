@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>first heading</h1>
+    <h2 id="second-heading">second heading</h2>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis dicta esse tempora, doloremque suscipit magnam! Nobis, quos illum. Voluptatibus temporibus ipsam dolore laboriosam est consectetur officiis hic deleniti eveniet quam.i</p>
+    
+</body>
+<script>
+    const firstH=document.createElement('h1')
+    firstH.id='firstH-heading'
+    firstH.className='para'
+    const textNode = document.createTextNode("hello world,welcome to js")
+    firstH.appendChild(textNode)
+    document.body.appendChild(firstH)
+    const para = document.createElement('p');
+    para.className = "para-class";
+    para.textContent = "This is a paragraph with a class.";
+    document.body.appendChild(para);
+
+    const secondH=document.getElementById('second-heading')
+    secondH.remove()
+</script>
+</html>
